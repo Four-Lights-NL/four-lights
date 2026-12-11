@@ -43,7 +43,7 @@ jobs:
           echo "OCI_FULL_NAME_LC=${OCI_FULL_NAME,,}" >>${GITHUB_ENV}
 
       - name: Build image
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: ${{ inputs.context }}
           file: ${{ inputs.dockerfile }}
